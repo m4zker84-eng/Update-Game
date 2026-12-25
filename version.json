@@ -1,5 +1,5 @@
 {
   "version": "1.0.1",
-  "pck_url": "https://example.com/patch.pck",
+  "pck_url": "https://raw.githubusercontent.com/m4zker84-eng/Update-Game/refs/heads/main/patch.pck",
   "main_scene": "res://scenes/menus/main_menu.tscn"
 }
