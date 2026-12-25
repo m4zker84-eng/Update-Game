@@ -1,0 +1,5 @@
+{
+  "version": "1.0.1",
+  "pck_url": "https://example.com/patch.pck",
+  "main_scene": "res://scenes/menus/main_menu.tscn"
+}
